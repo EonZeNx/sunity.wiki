@@ -4,7 +4,7 @@ This wiki will hold technical documentation for developers; design decisions, co
 
 # Features
 ## Player
-This section is unfinished and requires contribution.
+_**This section is unfinished and requires contribution.**_
 
 ## Item System
 Players can interact with the world to obtain items which can act as weapons in battle, utility, or ingredients for other items.
@@ -18,8 +18,10 @@ See technical docs:
 - Setting up Player Inventory components
 - Adding a new item
 - Adding a new interactable
-This section is unfinished and requires contribution.
+
+_**This section is unfinished and requires contribution.**_
 
 ## Multiplayer
 MLAPI is used to provide networking functionality within SUnity.
-This section is unfinished and requires contribution.
+
+_**This section is unfinished and requires contribution.**_
