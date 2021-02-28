@@ -3,7 +3,7 @@ SUnity is the prototype name for our up and coming Unity 3rd person shooter game
 This wiki will hold technical documentation for developers; design decisions, code regulations, etc.
 
 To get started, see the following technical docs:
-- [New Scene Checklist](https://github.com/Eonzenex/sunity/wiki/New-Scene-Checklist)
+- [New scene checklist](https://github.com/Eonzenex/sunity/wiki/New-scene-checklist)
 
 # Features
 ## Player
