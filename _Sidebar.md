@@ -1,10 +1,9 @@
-# Overall
+# Sunity Wiki
+## Overall
 [Home](https://github.com/Eonzenex/sunity/wiki)
 
-# Setup
-
+## Setup
 [New scene checklist](https://github.com/Eonzenex/sunity/wiki/New-scene-checklist)
 
-# Item
-
+## Item
 [Adding a new item](https://github.com/Eonzenex/sunity/wiki/Adding-a-new-item)
