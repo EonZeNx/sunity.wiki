@@ -1,4 +1,4 @@
-* [Home][https://github.com/Eonzenex/sunity/wiki]
+* [Home](https://github.com/Eonzenex/sunity/wiki)
 
 # Setup
 * [New scene checklist](https://github.com/Eonzenex/sunity/wiki/New-scene-checklist)
