@@ -1,3 +1,11 @@
+# Table of contents
+- [Objects that every scene should have](#objects-that-every-scene-should-have)
+  * [GameManager](#gamemanager)
+  * [NetworkingManager](#networkingmanager)
+  * [UI](#ui)
+  * [MainMenu](#mainmenu)
+  * [EventSystem](#eventsystem)
+
 # Objects that every scene should have
 <img src=https://user-images.githubusercontent.com/77520670/109405900-a6e7b800-79d9-11eb-8004-a275f4ef6713.png height="100">
 
