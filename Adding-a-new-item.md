@@ -68,7 +68,7 @@ Creating custom functionality can be done by extending the ```Scripts/Inventory/
 - ```OnUsePrimary```: Left click item in player hotbar
 - ```OnUseSecondary```: Right click item in player hotbar
 
-The subclass that extends off of ```Item``` can then be registered within ```InventoryManager``` (see [Registering an item](https://github.com/Eonzenex/sunity/wiki/_new#registering-an-item)) and will have custom left click/right click functionality.
+The subclass that extends off of ```Item``` can then be registered within ```InventoryManager``` (see [Registering an item](https://github.com/Eonzenex/sunity/wiki/Adding-a-new-item#registering-an-item)) and will have custom left click/right click functionality.
 See the example below.
 
 _Figure 2: Example HealingItem, extends from Item ```Scripts/Inventory/Item/HealingItem.cs```_
