@@ -1,10 +1,14 @@
 # Objects that every scene should have
+<img src=https://user-images.githubusercontent.com/77520670/109405900-a6e7b800-79d9-11eb-8004-a275f4ef6713.png height="100">
+
+*Figure 1: Example of all game objects that a scene should have*
+
 ## GameManager 
 (Prefab/**GameManager.prefab**)
 
 <img src="https://user-images.githubusercontent.com/77520670/109405723-5459cc00-79d8-11eb-87cf-1a1ca047caac.png" height="300">
 
-*Figure 1: GameManager in the Unity Inspector*
+*Figure 2: GameManager in the Unity Inspector*
 
 This game object is in charge of storing global game state and definitions, and UI element references. Here are references that need to be assigned through the inspector:
 - InventoryManager
@@ -23,7 +27,7 @@ In charge of networking and multiplayer functionality. Needed for MLAPI.
 ## UI 
 (Prefab/UI/**UI.prefab**)
 
-Contains all UI menus and elements that the player will see.
+Contains all UI menus and elements that the player will see. Should be disabled on start.
 
 ## MainMenu 
 (Prefab/UI/**MainMenu.prefab**)
