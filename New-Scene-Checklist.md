@@ -17,16 +17,20 @@ This game object is in charge of storing global game state and definitions, and 
 
 ## NetworkingManager
 (Prefab/**NetworkingManager.prefab**)
+
 In charge of networking and multiplayer functionality. Needed for MLAPI.
 
 ## UI 
 (Prefab/UI/**UI.prefab**)
+
 Contains all UI menus and elements that the player will see.
 
 ## MainMenu 
 (Prefab/UI/**MainMenu.prefab**)
+
 The main menu, which the user interfaces with to be able to start a game.
 
 ## EventSystem 
 (Auto-generated alongside the creation of any UI elements.)
+
 Required for Unity's UI system.
