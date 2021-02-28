@@ -24,6 +24,4 @@ See technical docs:
 _**This section is unfinished and requires contribution.**_
 
 ## Multiplayer
-MLAPI is used to provide networking functionality within SUnity. For developing with MLAPI, see their [official website](https://mlapi.network/wiki/messaging-system).
-
-_**This section is unfinished and requires contribution.**_
+MLAPI is used to provide networking functionality within SUnity. For help with developing with MLAPI in SUnity, see their [official website](https://mlapi.network/wiki/messaging-system).
