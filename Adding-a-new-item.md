@@ -30,7 +30,7 @@ void InitItemAndInventory()
 }
 ```
 
-Within ```Scripts/InventoryManager.cs#InitItemAndInventory()```, add a new instance of ```Item``` (or something extending ```Item``` for advanced functionality), and give it the following properties through the constructor:
+Within ```Scripts/InventoryManager.cs#InitItemAndInventory()```, add a new instance of ```Item``` (or something extending ```Item``` for [advanced functionality](https://github.com/Eonzenex/sunity/wiki/Adding-a-new-item#registering-an-item)), and give it the following properties through the constructor:
 - ID
 - Name
 - Description
