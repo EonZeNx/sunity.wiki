@@ -18,7 +18,6 @@ They store items in their internal storage (inventory), or in external storage (
 *Figure 1: User inventory and hotbar*
 
 See technical docs:
-- Setting up Player Inventory components
 - Adding a new item
 - Adding a new interactable
 
