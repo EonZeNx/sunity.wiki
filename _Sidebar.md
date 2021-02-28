@@ -1,4 +1,4 @@
-# Sunity Wiki
+# SUnity Wiki
 ## Overall
 [Home](https://github.com/Eonzenex/sunity/wiki)
 
