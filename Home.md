@@ -18,7 +18,7 @@ They store items in their internal storage (inventory), or in external storage (
 *Figure 1: User inventory and hotbar*
 
 See technical docs:
-- Adding a new item
+- [Adding a new item](https://github.com/Eonzenex/sunity/wiki/Adding-a-new-item)
 - Adding a new interactable
 
 _**This section is unfinished and requires contribution.**_
